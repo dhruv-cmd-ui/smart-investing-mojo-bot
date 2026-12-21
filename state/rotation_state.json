@@ -1,27 +1,27 @@
 {
   "_slot_cursor": {
-    "morning": 2,
+    "morning": 1,
     "evening": 1
   },
   "deep_dive": {
     "order": [
-      14,
-      0,
-      4,
-      12,
-      8,
-      11,
-      5,
       3,
-      9,
-      13,
-      1,
-      6,
-      2,
       7,
-      10
+      0,
+      5,
+      4,
+      9,
+      1,
+      10,
+      14,
+      6,
+      13,
+      11,
+      2,
+      12,
+      8
     ],
-    "cursor": 15
+    "cursor": 1
   },
   "book_picks": {
     "order": [
