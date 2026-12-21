@@ -1,7 +1,7 @@
 {
   "_slot_cursor": {
     "morning": 1,
-    "evening": 1
+    "evening": 2
   },
   "deep_dive": {
     "order": [
@@ -59,16 +59,16 @@
   },
   "deal_alerts": {
     "order": [
-      4,
-      7,
+      5,
+      3,
       0,
       1,
-      2,
       6,
-      3,
-      5
+      4,
+      2,
+      7
     ],
-    "cursor": 8
+    "cursor": 1
   },
   "template_promo": {
     "order": [
